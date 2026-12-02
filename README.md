@@ -1,7 +1,7 @@
 # The Benjamin Pritchard Podcast
-**Spoken Word, Bhakti Yoga, Spiritual Philosophy, and Autobiographical Memoir**
+**Spoken Word, Bhakti Yoga, Spiritual Philosophy, Autobiographical Memoir, Sex, Drugs, Girls and Classical Music**
 
-*Host: Reverend Dr. Benjamin E. Pritchard*  
+*Host: Reverend Dr. Benjamin E. Pritchard, Ph.D*  
 *Total Episodes: 26 | Total Duration: 27:27:07 | Total Audio Size: 378.3 MB*
 
 ---
