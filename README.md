@@ -1,8 +1,8 @@
 # The Benjamin Pritchard Podcast
-**Spoken Word, Bhakti Yoga, Spiritual Philosophy, Autobiographical Memoir, Sex, Drugs, Girls and Classical Music**
+**Spoken Word, Bhakti Yoga, Spiritual Philosophy, and Autobiographical Memoir**
 
-*Host: Reverend Dr. Benjamin E. Pritchard, Ph.D*  
-*Total Episodes: 26 | Total Duration: 27:27:07 | Total Audio Size: 378.3 MB*
+*Host: Reverend Dr. Benjamin E. Pritchard*  
+*Total Episodes: 33 | Total Duration: 31:59:11 | Total Audio Size: 441.0 MB*
 
 ---
 
@@ -43,6 +43,13 @@ Every episode has been carefully remastered and compressed into speech-optimized
 | [<img src="images/episode-24.jpg" width="64" alt="Episode 24 Cover">](images/episode-24.jpg) | 24 | 2026-11-20 | **Prologue: You Better Hold Still (Memoir Focus)** | 10:32 | 2.5 MB | [Listen (MP3)](audio/24_2026-11-20_you-better-hold-still-prologue-focus.mp3) | [Transcript](transcripts/24_2026-11-20_you-better-hold-still-prologue-focus.txt) |
 | [<img src="images/episode-25.jpg" width="64" alt="Episode 25 Cover">](images/episode-25.jpg) | 25 | 2026-11-21 | **Episode 3: Personal Responsibility and Atonement (Leo Pritchard Non-Memorial)** | 1:46:10 | 24.4 MB | [Listen (MP3)](audio/25_2026-11-21_personal-responsibility-and-atonement-episode-3.mp3) | [Transcript](transcripts/25_2026-11-21_personal-responsibility-and-atonement-episode-3.txt) |
 | [<img src="images/episode-26.jpg" width="64" alt="Episode 26 Cover">](images/episode-26.jpg) | 26 | 2026-11-22 | **Special Sermon: Non-Requiem for Leo, Reverend Dr. Benjamin E. Pritchard** | 1:55:15 | 26.4 MB | [Listen (MP3)](audio/26_2026-11-22_non-requiem-for-leo-special-sermon.mp3) | [Transcript](transcripts/26_2026-11-22_non-requiem-for-leo-special-sermon.txt) |
+| [<img src="images/episode-27.jpg" width="64" alt="Episode 27 Cover">](images/episode-27.jpg) | 27 | 2026-11-27 | **Eh What's Up Doc? BallaMortiAvatara** | 34:33 | 8.0 MB | [Listen (MP3)](audio/27_2026-11-27_eh-whats-up-doc-ballamortiavatara.mp3) | [Transcript](transcripts/27_2026-11-27_eh-whats-up-doc-ballamortiavatara.txt) |
+| [<img src="images/episode-28.jpg" width="64" alt="Episode 28 Cover">](images/episode-28.jpg) | 28 | 2026-11-30 | **Fast Carz and Pretty Girlz: Route 66 NYC to SoCal** | 23:07 | 5.3 MB | [Listen (MP3)](audio/28_2026-11-30_fast-carz-and-pretty-girlz-route-66.mp3) | [Transcript](transcripts/28_2026-11-30_fast-carz-and-pretty-girlz-route-66.txt) |
+| [<img src="images/episode-29.jpg" width="64" alt="Episode 29 Cover">](images/episode-29.jpg) | 29 | 2026-12-02 | **3 Decades of Dr. Ben: An Indian, a Hillbilly, and a Vaishnavite Mystic** | 41:31 | 9.6 MB | [Listen (MP3)](audio/29_2026-12-02_3-decades-of-dr-ben-vaishnavite-mystic.mp3) | [Transcript](transcripts/29_2026-12-02_3-decades-of-dr-ben-vaishnavite-mystic.txt) |
+| [<img src="images/episode-30.jpg" width="64" alt="Episode 30 Cover">](images/episode-30.jpg) | 30 | 2026-12-03 | **Clinically Dead on the Kent Stage with Dr. Ben & Brother Andernie** | 41:03 | 9.4 MB | [Listen (MP3)](audio/30_2026-12-03_clinically-dead-on-the-kent-stage.mp3) | [Transcript](transcripts/30_2026-12-03_clinically-dead-on-the-kent-stage.txt) |
+| [<img src="images/episode-31.jpg" width="64" alt="Episode 31 Cover">](images/episode-31.jpg) | 31 | 2026-12-03 | **Kundalini Awakening: Meta-Analysis of 5 Kundalini Activations** | 35:31 | 8.2 MB | [Listen (MP3)](audio/31_2026-12-03_kundalini-awakening-meta-analysis-5-activations.mp3) | [Transcript](transcripts/31_2026-12-03_kundalini-awakening-meta-analysis-5-activations.txt) |
+| [<img src="images/episode-32.jpg" width="64" alt="Episode 32 Cover">](images/episode-32.jpg) | 32 | 2026-12-06 | **And There Were Tigers There: At the Temple of the Sun and The Moon** | 1:10:44 | 16.2 MB | [Listen (MP3)](audio/32_2026-12-06_and-there-were-tigers-temple-of-sun-and-moon.mp3) | [Transcript](transcripts/32_2026-12-06_and-there-were-tigers-temple-of-sun-and-moon.txt) |
+| [<img src="images/episode-33.jpg" width="64" alt="Episode 33 Cover">](images/episode-33.jpg) | 33 | 2026-12-06 | **Effortless Kundalini Flipping in Kṛṣṇa Consciousness** | 25:30 | 5.9 MB | [Listen (MP3)](audio/33_2026-12-06_effortless-kundalini-flipping-krishna-consciousness.mp3) | [Transcript](transcripts/33_2026-12-06_effortless-kundalini-flipping-krishna-consciousness.txt) |
 
 ---
 
@@ -311,4 +318,76 @@ Every episode has been carefully remastered and compressed into speech-optimized
 - **Links:** [Audio MP3](audio/26_2026-11-22_non-requiem-for-leo-special-sermon.mp3) | [Transcript](transcripts/26_2026-11-22_non-requiem-for-leo-special-sermon.txt) | [Cover Art](images/episode-26.jpg)
 
 > A comprehensive formal Sunday morning sermon addressing medical record integrity, truth-telling, the sovereignty of the soul, and celebrating the complete health and resilience of his family.
+
+### Winter Dispatches & Kundalini Meta-Analysis (Nov–Dec 2026)
+
+#### Episode 27: Eh What's Up Doc? BallaMortiAvatara
+
+[<img src="images/episode-27.jpg" width="160" alt="Episode 27 Cover">](images/episode-27.jpg)
+
+- **Date:** 2026-11-27
+- **Duration:** 34:33 (8.0 MB)
+- **Links:** [Audio MP3](audio/27_2026-11-27_eh-whats-up-doc-ballamortiavatara.mp3) | [Transcript](transcripts/27_2026-11-27_eh-whats-up-doc-ballamortiavatara.txt) | [Cover Art](images/episode-27.jpg)
+
+> Ben unpacks the six primary opulences of Krishna—wealth, strength, beauty, knowledge, fame, and renunciation—through a playful, non-linear lens connecting the Srimad-Bhagavatam and Vedic multiverse with *Rick and Morty*, while chronicling his all-weather training toward a 100-mile race in July 2027.
+
+#### Episode 28: Fast Carz and Pretty Girlz: Route 66 NYC to SoCal
+
+[<img src="images/episode-28.jpg" width="160" alt="Episode 28 Cover">](images/episode-28.jpg)
+
+- **Date:** 2026-11-30
+- **Duration:** 23:07 (5.3 MB)
+- **Links:** [Audio MP3](audio/28_2026-11-30_fast-carz-and-pretty-girlz-route-66.mp3) | [Transcript](transcripts/28_2026-11-30_fast-carz-and-pretty-girlz-route-66.txt) | [Cover Art](images/episode-28.jpg)
+
+> A lively preview of Chapter 9 of *Relaxing into the Coolness of Krishna*, 'Fast Carz and Pretty Girlz'—blending road-trip stories from New York to Southern California, reflections on Rishikesh, receiving the Maha Mantra on MP3, and navigating material glamour with higher consciousness.
+
+#### Episode 29: 3 Decades of Dr. Ben: An Indian, a Hillbilly, and a Vaishnavite Mystic
+
+[<img src="images/episode-29.jpg" width="160" alt="Episode 29 Cover">](images/episode-29.jpg)
+
+- **Date:** 2026-12-02
+- **Duration:** 41:31 (9.6 MB)
+- **Links:** [Audio MP3](audio/29_2026-12-02_3-decades-of-dr-ben-vaishnavite-mystic.mp3) | [Transcript](transcripts/29_2026-12-02_3-decades-of-dr-ben-vaishnavite-mystic.txt) | [Cover Art](images/episode-29.jpg)
+
+> Celebrating official Spotify distribution and logarithmic 'decades' toward his 100-episode milestone, Ben defines yoga as union with day-to-day reality, contrasts life inside Maya with Krishna Consciousness, and introduces his five-person Kundalini meta-analysis.
+
+#### Episode 30: Clinically Dead on the Kent Stage with Dr. Ben & Brother Andernie
+
+[<img src="images/episode-30.jpg" width="160" alt="Episode 30 Cover">](images/episode-30.jpg)
+
+- **Date:** 2026-12-03
+- **Duration:** 41:03 (9.4 MB)
+- **Links:** [Audio MP3](audio/30_2026-12-03_clinically-dead-on-the-kent-stage.mp3) | [Transcript](transcripts/30_2026-12-03_clinically-dead-on-the-kent-stage.txt) | [Cover Art](images/episode-30.jpg)
+
+> Previewing Chapter 13 of his memoir from his Kent State 'Dr. Gonzo' years (ages 18–38), Ben explores Tantra and the tangible reality of Maya, Patanjali's *pratyahara*, and the Bhagavad-gita's synthesis of yoga paths culminating in devotion to Krishna.
+
+#### Episode 31: Kundalini Awakening: Meta-Analysis of 5 Kundalini Activations
+
+[<img src="images/episode-31.jpg" width="160" alt="Episode 31 Cover">](images/episode-31.jpg)
+
+- **Date:** 2026-12-03
+- **Duration:** 35:31 (8.2 MB)
+- **Links:** [Audio MP3](audio/31_2026-12-03_kundalini-awakening-meta-analysis-5-activations.mp3) | [Transcript](transcripts/31_2026-12-03_kundalini-awakening-meta-analysis-5-activations.txt) | [Cover Art](images/episode-31.jpg)
+
+> Launching his oral history meta-analysis comparing five self-reported Kundalini awakenings—including his own spontaneous awakening at age 38 in India—Ben distinguishes impersonal higher consciousness from personal Vaishnava devotion and surrender.
+
+#### Episode 32: And There Were Tigers There: At the Temple of the Sun and The Moon
+
+[<img src="images/episode-32.jpg" width="160" alt="Episode 32 Cover">](images/episode-32.jpg)
+
+- **Date:** 2026-12-06
+- **Duration:** 1:10:44 (16.2 MB)
+- **Links:** [Audio MP3](audio/32_2026-12-06_and-there-were-tigers-temple-of-sun-and-moon.mp3) | [Transcript](transcripts/32_2026-12-06_and-there-were-tigers-temple-of-sun-and-moon.txt) | [Cover Art](images/episode-32.jpg)
+
+> An expansive holiday-season discourse weaving together family history, pure mathematics and the origins of the Enneagram, candid music-bar storytelling, and reflections on the incomparable wonder of Krishna Lila.
+
+#### Episode 33: Effortless Kundalini Flipping in Kṛṣṇa Consciousness
+
+[<img src="images/episode-33.jpg" width="160" alt="Episode 33 Cover">](images/episode-33.jpg)
+
+- **Date:** 2026-12-06
+- **Duration:** 25:30 (5.9 MB)
+- **Links:** [Audio MP3](audio/33_2026-12-06_effortless-kundalini-flipping-krishna-consciousness.mp3) | [Transcript](transcripts/33_2026-12-06_effortless-kundalini-flipping-krishna-consciousness.txt) | [Cover Art](images/episode-33.jpg)
+
+> Expanding his five-part Kundalini compare-and-contrast series, Ben invites listeners with awakening experiences to connect, examines higher states of consciousness in Vedic cosmology, and reflects on Krishna devotees as stewards of sacred wisdom.
 
