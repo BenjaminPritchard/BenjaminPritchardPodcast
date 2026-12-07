@@ -1,5 +1,10 @@
+<p align="center">
+  <img src="images/kundalini-lightning-path-logo.png" width="180" alt="The Kundalini Lightning Path Emblem">
+</p>
+
 # The Benjamin Pritchard Podcast
-**Spoken Word, Bhakti Yoga, Spiritual Philosophy, and Autobiographical Memoir**
+### *The Kundalini Lightning Path to Higher Consciousness And The Love of God*
+**Dispatches from Kṛṣṇa Consciousness — Spoken Word, Bhakti Yoga, Kundalini Awakening & Autobiographical Memoir**
 
 *Host: Reverend Dr. Benjamin E. Pritchard*  
 *Total Episodes: 34 (Season 1: 33 Audio | Season 2: 1 Video) | Total Duration: 32:31:25 | Audio Archive Size: 441.0 MB*
@@ -9,7 +14,7 @@
 ---
 
 ## About The Show
-The Benjamin Pritchard Podcast documents the life, teachings, and spiritual journey of Reverend Dr. Benjamin E. Pritchard. Spanning from deep explorations of Bhakti yoga, Kundalini awakening, and his upcoming memoir *Relaxing into the Coolness of Krishna*, to early-morning marathon training runs, musical counterpoint (*Bach in the Mirror*), impassioned sermons on medical ethics and family resilience, and Season 2 video interviews with spiritual teachers.
+Part of **The Kundalini Lightning Path to Higher Consciousness And The Love of God** ([lightningpath.org](https://www.lightningpath.org/)), The Benjamin Pritchard Podcast documents the life, teachings, and spiritual journey of Reverend Dr. Benjamin E. Pritchard. Spanning from deep explorations of Bhakti yoga, Kundalini awakening, and his upcoming memoir *Relaxing into the Coolness of Krishna*, to early-morning marathon training runs, musical counterpoint (*Bach in the Mirror*), impassioned sermons on medical ethics and family resilience, and Season 2 video interviews with spiritual teachers.
 
 Season 1 episodes have been remastered and compressed into speech-optimized 32 kbps mono MP3 format for seamless online playback and GitHub distribution, accompanied by complete verbatim transcripts and full episode summaries. Season 2 introduces full video interviews hosted on Spotify.
 
